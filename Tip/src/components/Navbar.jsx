@@ -1,11 +1,12 @@
-import React from 'react'
-
-const Navbar = () => {
+const Navbar = (props) => {
+  function Change() {
+    props.setThem("dark"); 
+  }
   return (
     <div>
-      <button>Change Theme</button>
+      <button onClick={Change}>Change Theme</button>
     </div>
-  )
-}
+  );
+};
 
-export default Navbar
+export default Navbar;
